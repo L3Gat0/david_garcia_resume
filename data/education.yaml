@@ -1,0 +1,16 @@
+- name: Masters in Management Information Systems
+  university: University of Arizona
+  location: Tucson, AZ
+  more: with Thesis # Optional field, if you want to add a non-standard line.
+  link: https://... # Optional field, include a link to your project.
+  date: 2024-2026
+  gpa: 3.5 / 4.00
+  details: >
+    Courses Taken:
+     - MIS 547: Cloud Computing
+
+- name: Bs. Management Information Systems
+  university: University of Arizona
+  location: Tucson, AZ
+  date: 2016 - 2020
+  gpa : 3.15 / 4.00

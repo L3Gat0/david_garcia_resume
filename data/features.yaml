@@ -1,0 +1,57 @@
+about:
+  name: David Garcia Hermosillo
+  tagline: Systems Infrastructure Specialist
+  phone: "5202*2****"
+  email: dgarcia592@arizona.edu
+  links:
+    - title: /in/mertbakir
+      url: https://tr.linkedin.com/in/dgarcia
+      icon: fab fa-linkedin
+    - title: mertbakir
+      url: https://gitlab.com/L3Gat0/
+      icon: fab fa-gitlab
+    - title: mertbakir
+      url: https://github.com/L3Gat0
+      icon: fab fa-github
+  details: |
+    System Admin for the University of Arizona while getting Masters in Management Information Systems.
+    Specialize in Server Management, Linux systems, Cloud Computing
+
+    Expected to graduate May 2026
+
+
+skills:
+  - groupName: vSphere
+    list:
+      - Storage Management - CVE Checks - Server Mgmt
+      - Back Ups - Networking
+
+  - groupName: Data Analysis & Analytics
+    list:
+      - Python - R - SQL
+      - Excel - Ruby - SPSS
+      - YAML - Ansible - OR Tools
+
+  - groupName: Programming & Systems
+    list:
+      - C# - Git - Docker - NGINX
+      - Linux - CentOS RHEL
+
+interests:
+  - Cloud Computing
+  - Containerization
+  - Network Troubleshooting
+
+languages:
+  - name: English
+    level: Native
+
+  - name: Spanish
+    level: Native
+    certificates:
+      - "Training for"
+      - "RHEL"
+
+awards:
+
+certificates: 
